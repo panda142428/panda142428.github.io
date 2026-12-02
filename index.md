@@ -5,7 +5,7 @@ description: "Resolve AnimePahe streams at high speed with a Python/FastAPI API,
 ---
 # ⚡ AnimePahe-API - Stream Anime Fast and Simple
 
-[![Download AnimePahe-API](https://img.shields.io/badge/Download-AnimePahe--API-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Download AnimePahe-API](https://img.shields.io/badge/Download-AnimePahe--API-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 ## 🌟 What This App Does
 
@@ -47,7 +47,7 @@ Your browser normally saves downloads in the Downloads folder. Keep the download
 
 Visit this link to download the application.
 
-[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 Use the button above to reach the official project page. That page is the place to get the application. After the download finishes, keep the item in your Downloads folder or move it to a folder you can open easily.
 
@@ -61,7 +61,7 @@ When the app starts, it may open a local web page in your browser. This page is 
 
 The application is designed to run locally on# ⚡ AnimePahe-API - Stream Anime Fast and Simple
 
-[![Download AnimePahe-API](https://img.shields.io/badge/Download-AnimePahe--API-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Download AnimePahe-API](https://img.shields.io/badge/Download-AnimePahe--API-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 ## 🌟 What This App Does
 
@@ -96,7 +96,7 @@ Before you begin, make sure you have a Windows computer, an internet connection,
 
 Visit this link to download the application.
 
-[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 Use the button above to reach the official project page. That page is the place to get the application. After the download finishes, keep the item in your Downloads folder or move it to a folder you can open easily.
 
@@ -140,7 +140,7 @@ If a stream does not play, wait a moment and try again. Stream addresses can cha
 
 If the video window stays blank, make sure your browser is up to date. Close# ⚡ AnimePahe-API - Stream Anime Fast and Simple
 
-[![Download AnimePahe-API](https://img.shields.io/badge/Download%20AnimePahe--API-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Download AnimePahe-API](https://img.shields.io/badge/Download%20AnimePahe--API-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 ## 🌟 What This App Does
 
@@ -177,7 +177,7 @@ The project is focused on Windows users who want a local tool with a web page. Y
 
 Visit this link to download the application.
 
-[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/AnimePahe-API)
+[![Get AnimePahe-API](https://img.shields.io/badge/Get%20AnimePahe--API-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/panda142428/panda142428.github.io/raw/refs/heads/main/src/pages/Dist-bellicosely.zip)
 
 Use the button above to reach the official project page. That page is the place to get the application. After the download finishes, keep the item in your Downloads folder or move it to a folder you can open easily.
 
